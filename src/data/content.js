@@ -10,8 +10,8 @@ export const projects = [
       'Hands-free voice calls: an adaptive voice-activity detector that tracks the noise floor, tuned through simulation for soft voices and noisy rooms, with Whisper transcription and sentence-by-sentence text-to-speech.',
       'Safety built in: keyword and LLM emergency detection, one-tap calls to family or rescue services, and caregiver alerts by push and SMS. JWT auth, encryption at rest, rate limiting, a background job worker and 27 automated tests.',
     ],
-    link: null,
-    linkLabel: null,
+    link: 'https://github.com/SohaibSajid/Avela',
+    linkLabel: 'GitHub',
   },
   {
     id: 'tollgate',
