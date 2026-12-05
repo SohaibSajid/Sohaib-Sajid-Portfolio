@@ -102,7 +102,7 @@ export default function Projects() {
         transition={{ duration: 0.7, delay: 0.1 }}
         className="font-display text-3xl md:text-4xl text-paper max-w-xl mb-6"
       >
-        Four things, open each to see what&rsquo;s underneath.
+        Six things, open each to see what&rsquo;s underneath.
       </motion.h2>
 
       <div className="max-w-4xl mt-12">

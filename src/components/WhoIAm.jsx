@@ -4,7 +4,7 @@ const facts = [
   { label: 'Studying', value: 'BS Artificial Intelligence, ITU Lahore' },
   { label: 'Standing', value: '5th semester \u00b7 3.33 GPA \u00b7 Class of 2028' },
   { label: 'Based in', value: 'Lahore, Pakistan' },
-  { label: 'Currently', value: 'Building freelance AI & mobile products end to end' },
+  { label: 'Currently', value: 'Building Tollgate (final year project) and Avela; open to remote AI and full-stack roles' },
 ]
 
 export default function WhoIAm() {

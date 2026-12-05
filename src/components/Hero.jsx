@@ -69,9 +69,9 @@ export default function Hero() {
           className="mt-8 max-w-xl text-lg text-paper-dim leading-relaxed"
         >
           Third-year AI student at ITU Lahore. I ship full-stack AI and mobile
-          products end to end, and I like taking things apart to see how they
-          actually work — an SVM from raw NumPy, a memory cache from a
-          hand-built B-Tree.
+          products end to end: a voice AI companion that answers in under a
+          second, and a prepaid AI gateway that never double-charges. I like
+          taking things apart to see how they actually work.
         </motion.p>
       </div>
 

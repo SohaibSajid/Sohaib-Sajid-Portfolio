@@ -1,5 +1,33 @@
 export const projects = [
   {
+    id: 'avela',
+    name: 'Avela',
+    tagline: 'Voice-first AI companion for lonely and elderly users',
+    stack: ['Flutter', 'FastAPI', 'PostgreSQL + pgvector', 'Redis', 'Docker', 'Groq (GPT-OSS, Whisper)'],
+    depth: [
+      'Holds natural voice conversations in English, Urdu and Roman Urdu. A streaming LLM pipeline (NDJSON over HTTP and WebSockets) shows the first words in under a second, while a second, faster model runs mood, risk, memory and reminder analysis in the background without delaying replies.',
+      'Long-term memory through pgvector semantic search over facts extracted from conversations, plus call summaries that carry context into later calls.',
+      'Hands-free voice calls: an adaptive voice-activity detector that tracks the noise floor, tuned through simulation for soft voices and noisy rooms, with Whisper transcription and sentence-by-sentence text-to-speech.',
+      'Safety built in: keyword and LLM emergency detection, one-tap calls to family or rescue services, and caregiver alerts by push and SMS. JWT auth, encryption at rest, rate limiting, a background job worker and 27 automated tests.',
+    ],
+    link: null,
+    linkLabel: null,
+  },
+  {
+    id: 'tollgate',
+    name: 'Tollgate',
+    tagline: 'Prepaid AI API gateway and credit manager (final year project)',
+    stack: ['Python', 'FastAPI', 'PostgreSQL', 'Docker', 'Caddy', 'OpenAPI 3.1'],
+    depth: [
+      'OpenAI-compatible gateway that gives each client its own API key and routes requests to OpenAI, Anthropic and Google Gemini, so client apps never hold the real provider keys.',
+      'Prepaid billing: every request reserves its worst-case cost before calling the provider, and a separate worker charges the exact token usage once. Money is stored as integer micro-dollars in a ledger the app\'s database role can\'t modify.',
+      'Idempotent retries, rate and concurrency limits, spend caps, key revocation, and SSE streaming that bills correctly even when a stream fails midway.',
+      'Multi-node deployment behind a load balancer, verified through failover and database outages with zero failed requests and no double charges. 122 automated tests, and contract tests that keep the OpenAPI spec in sync with the server.',
+    ],
+    link: 'https://github.com/SohaibSajid/tollgate',
+    linkLabel: 'GitHub',
+  },
+  {
     id: 'joblens',
     name: 'JobLens',
     tagline: 'CV-to-job matching with live voice mock interviews',
@@ -66,6 +94,7 @@ export const experience = [
     org: 'Freelance',
     time: 'Jun 2024 — Present',
     points: [
+      'Build and deploy full-stack AI products: LLM integrations, FastAPI backends, Flutter and React frontends, and Docker deployments.',
       'Evaluate frameworks, APIs, and third-party services against real client constraints — cost, latency, data access — then implement and ship.',
       'Own client communication end-to-end: requirements, progress updates, and translating technical trade-offs into plain terms.',
     ],
@@ -74,12 +103,16 @@ export const experience = [
 
 export const skillGroups = [
   {
+    label: 'AI & LLM Systems',
+    items: ['Groq, OpenAI, Anthropic, Gemini APIs', 'Whisper', 'Streaming (SSE, NDJSON, WebSockets)', 'pgvector semantic search', 'LLM gateways & billing'],
+  },
+  {
     label: 'Machine Learning',
     items: ['Linear & logistic regression', 'SVMs', 'Decision trees', 'Ensemble methods', 'Neural networks', 'PyTorch', 'NumPy'],
   },
   {
     label: 'Systems & Data',
-    items: ['PostgreSQL', 'MongoDB', 'Redis', 'B-Trees & hashing', 'REST APIs', 'FastAPI'],
+    items: ['FastAPI', 'PostgreSQL', 'Redis', 'MongoDB', 'Docker & Docker Compose', 'Caddy', 'Alembic', 'OpenAPI 3.1', 'B-Trees & hashing'],
   },
   {
     label: 'Mobile & Frontend',
